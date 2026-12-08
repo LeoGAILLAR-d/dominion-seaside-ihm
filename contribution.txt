@@ -1,0 +1,31 @@
+Léo Gaillard:
+
+Création de la vue individuelle des cartes (CardView).
+
+Intégration des piles de cartes pour la réserve centrale avec leurs compteurs.
+
+Ajout d'une représentation visuelle pour la pioche.
+
+Mise en place (puis retrait pour optimiser l'affichage) d'une fonctionnalité de "carte survolée" pour lire les détails.
+
+Esthétique et interface utilisateur
+
+Mise en place du style global de l'application et configuration des fichiers CSS.
+
+Intégration des images de fond 
+
+Ergonomie et redimensionnement
+
+Intégration de ScrollPane pour protéger l'affichage des éléments.
+
+Multiples itérations sur le redimensionnement de la fenêtre pour assurer une interface adaptative et fluide.
+
+Zaccharia BOUR-HIM :
+
+Ecran d'acceuil avec choix de joueur et bouton de lancement
+
+Ecran de fin avec score et bouton pour quitter
+
+Gestion de l'affichage pour les cartes ou le joueur à besoin d'informations à l'écran
+
+Bouton yes/no quand un carte demande un choix
